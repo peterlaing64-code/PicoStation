@@ -16,3 +16,6 @@ Power it all with a pico running that code, and you should be fine!
 Be sure to put it in the homing position by manually moving the gauges BEFORE powering it on, or it will not read right. 
 
 Power the pico seprately from the rest of the circuit to avoid noise and frying the pico. 
+
+
+PLEASE INSTALL THE NECESSARY LIBS
